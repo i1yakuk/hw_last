@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Илья Кукушкин - О себе</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="components.css">
+    <link rel="stylesheet" href="adaptive.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="header-left">
+                <div class="logo">
+                    <div class="logo-icon">IK</div>
+                    Илья Кукушкин
+                </div>
+            </div>
+            
+            <div class="theme-switcher" id="themeSwitcher">
+                <span class="theme-icon sun">☀️</span>
+                <span class="theme-icon moon">🌙</span>
+                <div class="theme-switch"></div>
+            </div>
+            
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html" class="active">О себе</a></li>
+                    <li><a href="hobbies.html">Увлечения</a></li>
+                    <li><a href="gallery.html">Галерея</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <section class="hero" style="padding: calc(var(--spacing-unit) * 8) 0;">
+            <div class="container hero-content">
+                <h1>О себе</h1>
+                <p>Узнайте больше о моем образовании, навыках и жизненных принципах</p>
+            </div>
+        </section>
+        
+        <div class="container">
+            <section class="scroll-reveal">
+                <h2>Основная информация</h2>
+                <div class="table-container">
+                    <table>
+                        <tr>
+                            <th>Параметр</th>
+                            <th>Значение</th>
+                        </tr>
+                        <tr>
+                            <td>🎂 Возраст</td>
+                            <td>19 лет</td>
+                        </tr>
+                        <tr>
+                            <td>🏙️ Город</td>
+                            <td>Ярославль</td>
+                        </tr>
+                        <tr>
+                            <td>🎓 Образование</td>
+                            <td>Студент физико-технического университета</td>
+                        </tr>
+                        <tr>
+                            <td>🗣️ Языки</td>
+                            <td>Русский, English, Deutsch</td>
+                        </tr>
+                        <tr>
+                            <td>🎯 Цель</td>
+                            <td>Развиваться в IT и творческих направлениях</td>
+                        </tr>
+                    </table>
+                </div>
+            </section>
+            
+            <section class="scroll-reveal">
+                <h2>Мои принципы</h2>
+                <div class="grid grid-3">
+                    <div class="card">
+                        <h3>📚 Постоянное развитие</h3>
+                        <p>Верю в важность непрерывного обучения и самосовершенствования в профессиональной и личной жизни.</p>
+                    </div>
+                    <div class="card">
+                        <h3>⚖️ Баланс</h3>
+                        <p>Стремлюсь находить гармонию между работой, учебой, спортом и творчеством.</p>
+                    </div>
+                    <div class="card">
+                        <h3>🤝 Честность</h3>
+                        <p>Ценю открытость и прозрачность в общении с людьми и в отношении к делу.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="scroll-reveal">
+                <h2>Образовательный путь</h2>
+                <div class="timeline">
+                    <div class="card">
+                        <span class="badge">2023 - настоящее время</span>
+                        <h3>Физико-технический университет</h3>
+                        <p>Изучаю современные технологии, программирование и физические основы IT-индустрии.</p>
+                    </div>
+                    <div class="card">
+                        <span class="badge badge-secondary">2022</span>
+                        <h3>Изучение веб-разработки</h3>
+                        <p>Самостоятельное освоение HTML, CSS, JavaScript и создание первых проектов.</p>
+                    </div>
+                    <div class="card">
+                        <span class="badge badge-primary">Школьные годы</span>
+                        <h3>Технический лицей</h3>
+                        <p>Углубленное изучение математики, физики и информатики.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Илья Кукушкин</h3>
+                    <p>Студент, музыкант и начинающий разработчик из Ярославля.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="about.html">О себе</a></li>
+                        <li><a href="hobbies.html">Увлечения</a></li>
+                        <li><a href="gallery.html">Галерея</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Социальные сети</h4>
+                    <div class="social-links">
+                        <a href="https://vk.com/bolvdyshespasibo" title="VK">VK</a>
+                        <a href="https://t.me/bolvdyshespasibo" title="Telegram">TG</a>
+                        <a href="https://github.com/i1yakuk" title="GitHub">GH</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Илья Кукушкин. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Анимация появления при скролле
+        const scrollReveals = document.querySelectorAll('.scroll-reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('revealed');
+                }
+            });
+        }, { threshold: 0.1 });
+        scrollReveals.forEach(el => observer.observe(el));
+        
+        // Переключение темы
+        const themeSwitcher = document.getElementById('themeSwitcher');
+        const currentTheme = localStorage.getItem('theme') || 'auto';
+        
+        function setTheme(theme) {
+            document.documentElement.setAttribute('data-theme', theme);
+            localStorage.setItem('theme', theme);
+        }
+        
+        if (currentTheme === 'dark') {
+            setTheme('dark');
+        } else if (currentTheme === 'light') {
+            setTheme('light');
+        }
+        
+        themeSwitcher.addEventListener('click', () => {
+            const current = document.documentElement.getAttribute('data-theme');
+            if (!current || current === 'light') {
+                setTheme('dark');
+            } else {
+                setTheme('light');
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Илья Кукушкин - Галерея</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="components.css">
+    <link rel="stylesheet" href="adaptive.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="header-left">
+                <div class="logo">
+                    <div class="logo-icon">IK</div>
+                    Илья Кукушкин
+                </div>
+            </div>
+            
+            <div class="theme-switcher" id="themeSwitcher">
+                <span class="theme-icon sun">☀️</span>
+                <span class="theme-icon moon">🌙</span>
+                <div class="theme-switch"></div>
+            </div>
+            
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О себе</a></li>
+                    <li><a href="hobbies.html">Увлечения</a></li>
+                    <li><a href="gallery.html" class="active">Галерея</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <section class="hero" style="padding: calc(var(--spacing-unit) * 8) 0;">
+            <div class="container hero-content">
+                <h1>Галерея</h1>
+                <p>Визуальное представление моих увлечений и интересов</p>
+            </div>
+        </section>
+        
+        <div class="container">
+            <section class="scroll-reveal">
+                <h2>⚽ Спорт</h2>
+                <p class="text-center mb-4">Виды спорта, которыми я увлекаюсь и которые вдохновляют меня</p>
+                
+                <div class="grid grid-3">
+                    <div class="card">
+                        <div class="image-container">
+                            <img src="https://i.pinimg.com/originals/bc/21/64/bc2164ce77d1895133779860c2111434.jpg" alt="Единоборства" width="100%">
+                        </div>
+                        <h3>🥋 Единоборства</h3>
+                        <p>Дисциплина, самоконтроль и физическая подготовка - то, что дают единоборства.</p>
+                        <span class="badge">Сила духа</span>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="image-container">
+                            <img src="https://avatars.mds.yandex.net/i?id=b391cea63dbe08edf8592cd69b92997e_l-5428273-images-thumbs&n=13" alt="Футбол" width="100%">
+                        </div>
+                        <h3>⚽ Футбол</h3>
+                        <p>Командная игра, которая развивает стратегическое мышление и выносливость.</p>
+                        <span class="badge badge-primary">Команда</span>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="image-container">
+                            <img src="https://avatars.mds.yandex.net/i?id=e28d9b78f330bd23685e772aab2c3cd5_l-4303430-images-thumbs&n=13" alt="Волейбол" width="100%">
+                        </div>
+                        <h3>🏐 Волейбол</h3>
+                        <p>Динамичная игра, требующая координации, реакции и слаженной работы команды.</p>
+                        <span class="badge badge-secondary">Реакция</span>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="scroll-reveal">
+                <h2>🎮 Компьютерные игры</h2>
+                <p class="text-center mb-4">Игры, которые оставили след в моей жизни</p>
+                
+                <div class="grid grid-3">
+                    <div class="card">
+                        <div class="image-container">
+                            <img src="https://eventomania.ru/assets/images/dendy/battle-city-3.png" alt="Battle City" width="100%">
+                        </div>
+                        <h3>🎯 Battle City</h3>
+                        <p>Моя первая игра, с которой началось знакомство с миром видеоигр.</p>
+                        <p><small>Ностальгия по простым и честным играм детства</small></p>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="image-container">
+                            <img src="https://avatars.mds.yandex.net/i?id=a703707f90ff84a2fce7adf2bff1ba91_l-5434115-images-thumbs&n=13" alt="Dota 2" width="100%">
+                        </div>
+                        <h3>⚔️ Dota 2</h3>
+                        <p>Игра, в который был записан мой первый игровой видеоролик.</p>
+                        <p><small>Много часов стратегий, тактик и командной работы</small></p>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="image-container">
+                            <img src="https://avatars.mds.yandex.net/i?id=67b298ac74ea5526fa40c287927d1772_l-16307396-images-thumbs&n=13" alt="Counter-Strike" width="100%">
+                        </div>
+                        <h3>🔫 Counter-Strike</h3>
+                        <p>Игра, которая больше всех меня выводила, но тем не менее осталась в списке тех, в которые бы ещё заходил.</p>
+                        <p><small>Эмоции, адреналин и командный дух</small></p>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="scroll-reveal">
+                <h2>🎵 Музыкальные инструменты</h2>
+                <div class="grid grid-2">
+                    <div class="card">
+                        <div style="text-align: center; padding: 20px;">
+                            <div style="font-size: 4rem; margin-bottom: 20px;">🎸</div>
+                            <h3>Гитара</h3>
+                            <p>Основной инструмент для творчества и самовыражения. Играю в разных стилях, от акустики до электрогитары.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div style="text-align: center; padding: 20px;">
+                            <div style="font-size: 4rem; margin-bottom: 20px;">🎤</div>
+                            <h3>Вокал</h3>
+                            <p>Развиваю вокальные навыки, работаю над техникой и эмоциональной подачей в песнях.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Илья Кукушкин</h3>
+                    <p>Студент, музыкант и начинающий разработчик из Ярославля.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="about.html">О себе</a></li>
+                        <li><a href="hobbies.html">Увлечения</a></li>
+                        <li><a href="gallery.html">Галерея</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Социальные сети</h4>
+                    <div class="social-links">
+                        <a href="https://vk.com/bolvdyshespasibo" title="VK">VK</a>
+                        <a href="https://t.me/bolvdyshespasibo" title="Telegram">TG</a>
+                        <a href="https://github.com/i1yakuk" title="GitHub">GH</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Илья Кукушкин. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Анимация появления при скролле
+        const scrollReveals = document.querySelectorAll('.scroll-reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('revealed');
+                }
+            });
+        }, { threshold: 0.1 });
+        scrollReveals.forEach(el => observer.observe(el));
+        
+        // Переключение темы
+        const themeSwitcher = document.getElementById('themeSwitcher');
+        const currentTheme = localStorage.getItem('theme') || 'auto';
+        
+        function setTheme(theme) {
+            document.documentElement.setAttribute('data-theme', theme);
+            localStorage.setItem('theme', theme);
+        }
+        
+        if (currentTheme === 'dark') {
+            setTheme('dark');
+        } else if (currentTheme === 'light') {
+            setTheme('light');
+        }
+        
+        themeSwitcher.addEventListener('click', () => {
+            const current = document.documentElement.getAttribute('data-theme');
+            if (!current || current === 'light') {
+                setTheme('dark');
+            } else {
+                setTheme('light');
+            }
+        });
+        
+        // Увеличение изображений при клике
+        document.querySelectorAll('.image-container').forEach(container => {
+            container.addEventListener('click', function() {
+                this.classList.toggle('zoomed');
+            });
+        });
+    </script>
+    
+    <style>
+        /* Дополнительные стили для галереи */
+        .image-container {
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        
+        .image-container.zoomed {
+            transform: scale(1.05);
+            z-index: 100;
+        }
+        
+        .image-container img {
+            border-radius: var(--border-radius);
+        }
+    </style>
+</body>
+</html>

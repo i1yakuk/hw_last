@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Илья Кукушкин - Контакты</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="components.css">
+    <link rel="stylesheet" href="adaptive.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="header-left">
+                <div class="logo">
+                    <div class="logo-icon">IK</div>
+                    Илья Кукушкин
+                </div>
+            </div>
+            
+            <div class="theme-switcher" id="themeSwitcher">
+                <span class="theme-icon sun">☀️</span>
+                <span class="theme-icon moon">🌙</span>
+                <div class="theme-switch"></div>
+            </div>
+            
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О себе</a></li>
+                    <li><a href="hobbies.html">Увлечения</a></li>
+                    <li><a href="gallery.html">Галерея</a></li>
+                    <li><a href="contacts.html" class="active">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <section class="hero" style="padding: calc(var(--spacing-unit) * 8) 0;">
+            <div class="container hero-content">
+                <h1>Контакты</h1>
+                <p>Свяжитесь со мной для сотрудничества, вопросов или просто приятного общения</p>
+            </div>
+        </section>
+        
+        <div class="container">
+            <div class="grid grid-2">
+                <section class="scroll-reveal">
+                    <div class="card">
+                        <h2>📨 Написать мне</h2>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Ваше имя:</label>
+                                <input type="text" id="name" name="name" placeholder="Как к вам обращаться?" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email:</label>
+                                <input type="email" id="email" name="email" placeholder="example@mail.ru" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Тема сообщения:</label>
+                                <select id="subject" name="subject">
+                                    <option>Общий вопрос</option>
+                                    <option>Предложение о работе</option>
+                                    <option>Сотрудничество</option>
+                                    <option>Музыкальный проект</option>
+                                    <option>Другое</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Сообщение:</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Напишите ваше сообщение здесь..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">
+                                📤 Отправить сообщение
+                            </button>
+                        </form>
+                        
+                        <div class="alert alert-info mt-4">
+                            <strong>📝 Примечание:</strong> Форма в демо-режиме. Для реальной связи используйте контакты ниже.
+                        </div>
+                    </div>
+                </section>
+                
+                <section class="scroll-reveal">
+                    <div class="card">
+                        <h2>📱 Контактная информация</h2>
+                        
+                        <div class="contact-info">
+                            <div style="margin-bottom: 30px;">
+                                <h3>📧 Электронная почта</h3>
+                                <p>
+                                    <a href="mailto:ilya.kukushkin.2019@mail.ru" class="btn btn-secondary" style="width: 100%; text-align: center;">
+                                        ilya.kukushkin.2019@mail.ru
+                                    </a>
+                                </p>
+                            </div>
+                            
+                            <div style="margin-bottom: 30px;">
+                                <h3>📞 Телефон</h3>
+                                <p>
+                                    <a href="tel:+79159679451" class="btn btn-secondary" style="width: 100%; text-align: center;">
+                                        +7 (915) 967-94-51
+                                    </a>
+                                </p>
+                            </div>
+                            
+                            <div style="margin-bottom: 30px;">
+                                <h3>🏙️ Город</h3>
+                                <p>
+                                    <span class="badge" style="font-size: 1rem; padding: 10px 20px;">
+                                        Ярославль
+                                    </span>
+                                </p>
+                                <p>Готов к удаленной работе и сотрудничеству</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card mt-4">
+                        <h2>🌐 Социальные сети</h2>
+                        <div class="grid grid-3 text-center">
+                            <a href="https://vk.com/bolvdyshespasibo" class="btn btn-primary" style="flex-direction: column; padding: 15px;">
+                                <span style="font-size: 1.5rem;">VK</span>
+                                <small>Основное общение</small>
+                            </a>
+                            
+                            <a href="https://t.me/bolvdyshespasibo" class="btn btn-accent" style="flex-direction: column; padding: 15px;">
+                                <span style="font-size: 1.5rem;">Telegram</span>
+                                <small>Быстрые сообщения</small>
+                            </a>
+                            
+                            <a href="https://github.com/i1yakuk" class="btn" style="flex-direction: column; padding: 15px; background: #333; color: white;">
+                                <span style="font-size: 1.5rem;">GitHub</span>
+                                <small>Мои проекты</small>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            
+            <section class="scroll-reveal mt-4">
+                <div class="card">
+                    <h2>🗺️ Местоположение</h2>
+                    <p class="text-center">Ярославль - город с богатой историей и развитой IT-инфраструктурой</p>
+                    
+                    <div class="image-container mt-4">
+                        <img src="https://max-m.org/images/stories/virtuemart/product/kp401_yaroslavl_2.jpg" alt="Карта Ярославля" width="100%">
+                    </div>
+                    
+                    <div class="grid grid-3 mt-4">
+                        <div class="text-center">
+                            <h3>🚀 IT-Сообщество</h3>
+                            <p>Активное развитие технологического сектора в городе</p>
+                        </div>
+                        <div class="text-center">
+                            <h3>🎓 Образование</h3>
+                            <p>Множество вузов и образовательных программ</p>
+                        </div>
+                        <div class="text-center">
+                            <h3>🎵 Культура</h3>
+                            <p>Богатая культурная жизнь и творческая атмосфера</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="scroll-reveal mt-4">
+                <div class="alert alert-success">
+                    <h3 style="margin-bottom: 10px;">💼 Готов к сотрудничеству!</h3>
+                    <p>Открыт для предложений по работе в IT-сфере, музыкальных проектов и совместных творческих инициатив.</p>
+                    <p style="margin-top: 10px;">Не стесняйтесь обращаться по любым вопросам!</p>
+                </div>
+            </section>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Илья Кукушкин</h3>
+                    <p>Студент, музыкант и начинающий разработчик из Ярославля.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="about.html">О себе</a></li>
+                        <li><a href="hobbies.html">Увлечения</a></li>
+                        <li><a href="gallery.html">Галерея</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Социальные сети</h4>
+                    <div class="social-links">
+                        <a href="https://vk.com/bolvdyshespasibo" title="VK">VK</a>
+                        <a href="https://t.me/bolvdyshespasibo" title="Telegram">TG</a>
+                        <a href="https://github.com/i1yakuk" title="GitHub">GH</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Илья Кукушкин. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Анимация появления при скролле
+        const scrollReveals = document.querySelectorAll('.scroll-reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('revealed');
+                }
+            });
+        }, { threshold: 0.1 });
+        scrollReveals.forEach(el => observer.observe(el));
+        
+        // Переключение темы
+        const themeSwitcher = document.getElementById('themeSwitcher');
+        const currentTheme = localStorage.getItem('theme') || 'auto';
+        
+        function setTheme(theme) {
+            document.documentElement.setAttribute('data-theme', theme);
+            localStorage.setItem('theme', theme);
+        }
+        
+        if (currentTheme === 'dark') {
+            setTheme('dark');
+        } else if (currentTheme === 'light') {
+            setTheme('light');
+        }
+        
+        themeSwitcher.addEventListener('click', () => {
+            const current = document.documentElement.getAttribute('data-theme');
+            if (!current || current === 'light') {
+                setTheme('dark');
+            } else {
+                setTheme('light');
+            }
+        });
+        
+        // Обработка формы
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Спасибо за ваше сообщение! В демо-версии форма не отправляет данные. Для связи используйте контакты выше.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
